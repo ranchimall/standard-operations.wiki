@@ -10,6 +10,12 @@ Example:
     .then(result => process_resolve(result))
     .catch(error => process_reject(error))
 
+**Note: for nodejs use require and assign floTokenAPIto global**
+```
+global.floTokenAPI = require('/path/to/floTokenAPI');
+```
+
+
 ## Default values
 This module uses some default values. They can be overwritten by assigning values floGlobals.
 
